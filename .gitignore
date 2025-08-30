@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.vscode
+.godot/
+/android/
+art
+fonts
+*.svg
+*.tscn
+*.godot
+*.import
+*.uid
+*.tmp
